@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>高考理数化冲刺 · 6 大高频压轴模型 A4 速查讲义</title>
+  <style>
+    @page { size: A4; margin: 14mm 14mm; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      color: #1e293b;
+      background: #f8fafc;
+      margin: 0;
+      padding: 20px;
+      line-height: 1.55;
+      font-size: 13.5px;
+    }
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 24px 28px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+    }
+    @media print {
+      body { background: #fff; padding: 0; font-size: 12px; }
+      .sheet { box-shadow: none; padding: 0; max-width: 100%; }
+      .card { break-inside: avoid; }
+    }
+    header {
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+    }
+    h1 { margin: 0 0 4px; font-size: 20px; color: #0f172a; }
+    .meta { color: #475569; font-size: 12px; }
+    .meta a { color: #2563eb; text-decoration: none; font-weight: 600; }
+    .card {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px dashed #cbd5e1;
+      padding-bottom: 5px;
+      margin-bottom: 8px;
+    }
+    .card-head h2 { margin: 0; font-size: 15px; color: #0f172a; }
+    .lab-link { font-size: 11.5px; color: #2563eb; font-family: ui-monospace, monospace; }
+    ul { margin: 4px 0 8px 18px; padding: 0; }
+    li { margin-bottom: 3px; }
+    .trap {
+      background: #fef2f2;
+      border-left: 4px solid #dc2626;
+      padding: 7px 10px;
+      border-radius: 0 6px 6px 0;
+      font-size: 12.5px;
+      color: #7f1d1d;
+    }
+    .trap strong { color: #991b1b; }
+    footer {
+      margin-top: 14px;
+      padding-top: 8px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 11.5px;
+      color: #64748b;
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <header>
+      <h1>高考理数化冲刺 · 6 大高频压轴模型 A4 速查讲义</h1>
+      <div class="meta">
+        覆盖：物理（传送带 / 磁场放缩圆 / 双缝干涉 / 含容RC）· 数学（导数切线极值）· 化学（原电池盐桥）｜
+        免登录交互微实验：<a href="https://learn.sqzai.top/lab">learn.sqzai.top/lab</a>（Ctrl+P 直接存高清 PDF 打印）
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>01 物理 · 传送带共速与摩擦力突变</h2>
+        <span class="lab-link">learn.sqzai.top/lab/conveyor-belt</span>
+      </div>
+      <ul>
+        <li><strong>3 步骨架</strong>：① 判相对初速度定滑动摩擦力方向与 a₁ → ② 必算共速时间 t₁ 与位移 x₁，对比带长 L → ③ 共速瞬间重判摩擦力！</li>
+        <li><strong>倾斜带（倾角 θ）分水岭</strong>：μ ≥ tanθ 静摩擦锁死一起匀速；μ &lt; tanθ 滑动摩擦力<strong>瞬间反向</strong>，加速度突变为 g·sinθ − μg·cosθ。</li>
+      </ul>
+      <div class="trap"><strong>红框避坑：</strong>① 摩擦生热 Q = f<sub>滑</sub>·x<sub>相对路程</sub>（用总相对路程，不是划痕覆盖后的净长度！）；② 水平带轻放物块共速，Q = ½mv²，电动机多耗能 ΔE = mv²（恒为动能增量的 2 倍，与 μ 无关）。</div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>02 物理 · 有界磁场放缩圆与旋转圆临界</h2>
+        <span class="lab-link">learn.sqzai.top/lab/magnetic-circle</span>
+      </div>
+      <ul>
+        <li><strong>核心公式</strong>：R = mv₀/(|q|B)，T = 2πm/(|q|B)，t = (θ/2π)T；铁律：<strong>圆心角 θ = 速度偏转角 φ = 2 × 弦切角 α</strong>。</li>
+        <li><strong>放缩圆 vs 旋转圆</strong>：方向定速率变 → 圆心在垂直 v₀ 的直线上；速率定方向变 → 圆心在辅助圆上，边界最远打到 2R；磁聚焦条件 R<sub>磁</sub> = R<sub>轨</sub>。</li>
+      </ul>
+      <div class="trap"><strong>红框避坑：</strong>① 垂直射入宽 d 磁场，v₀ &lt; v<sub>c</sub> = qBd/m 时 180° 折返时间恒为 T/2，刚达 R = d 相切瞬间偏转角突变为 90°、时间骤降至 T/4！② 斜射相切 R(1 ± cosα) = d 必先用左手定则（负电荷四指反向）画准圆心再定符号。</div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>03 物理 · 杨氏双缝干涉与测波长实验</h2>
+        <span class="lab-link">learn.sqzai.top/lab/doubleslit</span>
+      </div>
+      <ul>
+        <li><strong>核心公式</strong>：Δx = (L/d)λ；白光干涉中央白纹、两侧彩纹<strong>紫在内红在外</strong>；进折射率 n 液体中频率 f 不变、波长缩为 λ/n、条纹变密（Δx' = Δx/n）。</li>
+        <li><strong>实验元件顺序</strong>：光源 → 滤光片（单色光）→ 单缝（线光源）→ 双缝（相干光）→ 遮光筒 → 光屏。</li>
+      </ul>
+      <div class="trap"><strong>红框避坑：</strong>① 数得第 1 到第 n 条亮纹总距 a，相邻间距是 Δx = a/(n−1)，绝不是 a/n！② 挡住一条缝不是全黑，而是变为中央宽、两侧窄不等距的<strong>单缝衍射条纹</strong>。</div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>04 物理 · 含容电路与 RC 暂态充放电</h2>
+        <span class="lab-link">learn.sqzai.top/lab/rc-transient</span>
+      </div>
+      <ul>
+        <li><strong>直流稳态</strong>：电容器等价断路，串联电阻无压降，电容电压等于并联支路电压；时间常数 τ = R<sub>eq</sub>C。</li>
+        <li><strong>I-t 图面积</strong> = 总电荷量 Q = CE（增大 R 峰值降低、变缓变胖，总面积不变）；恒压源经 R 充电至稳态，电阻生热恒为 ½CE²。</li>
+      </ul>
+      <div class="trap"><strong>红框避坑：</strong>① 断开电源（Q 不变）增大板距 d：C↓、U↑，但<strong>板间场强 E = 4πkQ/(ε<sub>r</sub>S) 与 d 无关保持不变</strong>！② 开关切换使极板正负极性反转时，通过导线的总电量要<strong>相加</strong> ΔQ = C(U₁ + U₂)。</div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>05 数学 · 导数切线、公切线与极值点</h2>
+        <span class="lab-link">learn.sqzai.top/lab/derivative-tangent</span>
+      </div>
+      <ul>
+        <li><strong>两曲线公切线</strong>：分设切点 (x₁, f(x₁))、(x₂, g(x₂))，列 f'(x₁) = g'(x₂) = [g(x₂)−f(x₁)]/(x₂−x₁)。</li>
+        <li><strong>切线放缩双黄金式</strong>：e<sup>x</sup> ≥ x + 1（x=0 取等）；ln x ≤ x − 1（x=1 取等）；过原点切 e<sup>x</sup> 为 y = ex。</li>
+      </ul>
+      <div class="trap"><strong>红框避坑：</strong>① 「过点 P 的切线」P 不一定是切点，必先设切点 (x₀, f(x₀)) 再代入 P 解根；② f'(x₀)=0 不一定有极值（如 x³），必验两侧异号；③ 多个单调区间绝不能用“∪”连接！</div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>06 化学 · 双液原电池与盐桥离子迁移</h2>
+        <span class="lab-link">learn.sqzai.top/lab/galvanic-cell</span>
+      </div>
+      <ul>
+        <li><strong>流向铁律</strong>：负极失电子氧化、正极得电子还原；外电路导线电子<strong>负 → 正</strong>；内电路与盐桥<strong>阳正阴负</strong>（K⁺ 向正极池、Cl⁻ 向负极池）。</li>
+        <li><strong>盐桥三作用</strong>：形成闭合回路、平衡两池电荷、隔离两极避免自放电，提供持续稳定电流。</li>
+      </ul>
+      <div class="trap"><strong>红框避坑：</strong>① 电子<strong>绝不下水进入溶液和盐桥</strong>！② 不能只背金属活动性：Mg-Al-NaOH 中 <strong>Al 是负极</strong>；Fe-Cu-浓HNO₃ 常温钝化 <strong>Cu 是负极</strong>！③ 含 AgNO₃ 池不能用 KCl 盐桥（防 AgCl 沉淀），改用 KNO₃。</div>
+    </section>
+
+    <footer>
+      <span>配套 48 张 UTF-8 Anki 原子化卡包可直接导入刷题</span>
+      <span>免费免登录交互微实验：https://learn.sqzai.top/lab</span>
+    </footer>
+  </div>
+</body>
+</html>
