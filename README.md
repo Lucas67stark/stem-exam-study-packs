@@ -36,11 +36,16 @@
 - `高考理数化-6大压轴模型-A4打印速查讲义.html` — 离线单文件，浏览器 `Ctrl+P` 直接存高清 A4 PDF 打印
 - `高考理数化-6大压轴模型-Anki记忆卡包-48张.tsv` — 6 模型 × 8 张原子化卡片，覆盖 `μ 与 tanθ`、`Mg-Al-NaOH 负极`、`过点切线设切点`、`断电调 d 场强不变` 等经典考坑
 
+### 3. 一键双击导入版 Anki 卡包（`.apkg`） · `anki-apkg/`
+支持电脑端 Anki、手机端 AnkiDroid / AnkiMobile **直接双击/点击导入**（内置浅色/夜间双模式卡片排版与层级标签，无需手动配置分隔符）：
+- `anki-apkg/LearnFlow-2026-College-Physics-Finals-90-Cards.apkg` — 大学物理（电磁学 + 波动光学）90 张期末核心卡
+- `anki-apkg/LearnFlow-2027-Gaokao-STEM-6Models-48-Cards.apkg` — 高三高考理数化 6 大压轴模型 48 张冲刺卡
+
 ---
 
-## 三、Anki 2 步导入说明（免手调映射）
-1. 打开电脑端 Anki → 左上角 **文件 → 导入**；
-2. 选中任意 `.tsv` 卡包文件直接确认即可（文件头已内嵌 `#separator:tab`、`#html:true`、`#tags column:3`，自动保留公式下标、红字高亮与层级标签）。
+## 三、Anki 导入说明（推荐直接双击 `.apkg`）
+- **方式 A（推荐，手机/电脑通用）**：下载 `anki-apkg/` 下对应的 `.apkg` 文件，直接双击（电脑）或用 AnkiDroid / AnkiMobile 打开即可一键导入整套卡片、层级标签与夜间排版样式。
+- **方式 B（自定义模板）**：如需改字段，也可在电脑端 Anki 选择 **文件 → 导入** `.tsv` 文件（已内嵌 `#separator:tab`、`#html:true`、`#tags column:3`）。
 
 ---
 
